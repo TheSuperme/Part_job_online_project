@@ -1,0 +1,3 @@
+基于STM32的触摸式饮品点单系统的设计
+
+了解stm32最小系统板--https://blog.csdn.net/zy2232652/article/details/139349843
